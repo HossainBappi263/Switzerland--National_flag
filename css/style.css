@@ -1,0 +1,30 @@
+*{
+    margin: 0; padding: 0;
+}
+.swisflag{
+    width: 400px;
+    height: 250px;
+    background-color: red;
+    margin: 0 auto;
+    position: relative;
+}
+.logo{
+    width: 150px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    }
+    .logone{
+        width: 40px;
+    height: 150px;
+    background-color: white;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    }
+    h1{
+        text-align: center;
+        color: brown;
+    }
